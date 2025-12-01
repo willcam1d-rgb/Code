@@ -1,0 +1,263 @@
+body {
+    display: inline-block;
+    width: 930px;height: 530px;
+    border: 1px solid blue;
+    background-color: cornsilk;
+}
+div {
+    display: inline-block;
+    color: aliceblue;
+    height: 60px;
+}
+
+.M_Pic {
+    margin: 0px;
+    width: 400px;height: 350px;
+
+}
+
+ul {
+    width: 800px;
+    display: flex;
+    justify-content: end;
+    gap: 50px;
+}
+img {
+    display: flex;
+    width: 40px;height: 40px;
+    margin-right: auto;
+
+}
+li {
+    list-style: none;
+    text-decoration: none;
+    
+
+}
+.M_BTN {
+    display: inline-block;
+    width: 150px;
+    height: 200px;
+    border: 1px solid black;
+    margin: 6px 6px 6px 6px; 
+    justify-items: center;
+    text-decoration: none;
+}
+.M_Sect {
+    width: 420px;height: 330px;
+    background-color: bisque;
+}
+
+.LMain {
+    p {
+        color: black;
+       text-align: justify; 
+        margin: 1px 1px  ;
+    }
+    display:flex;
+    width: 500px;height: 250px;
+    border: 1px solid brown;
+    background-color: antiquewhite;
+    border-radius: 10px;
+    margin: 10px 10px; 
+}
+
+.Main {
+    display:flex;
+    width: 450px;
+    height: 430px;
+    border: 1px solid blue;
+    margin: 10px 10px 10px 10px;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(135, 200, 221);
+    
+}
+a{
+    font-size: .9rem;
+}
+
+ .BTN {
+    display: flex;
+    width: 70px;height: 20px;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-left: 10px; 
+    color: blueviolet;
+}
+
+.BTN:hover {
+    background-color: bisque;
+}
+.BTN:active {
+    background-color: aqua;
+}
+
+section {
+    display: flex;
+    margin-top: 5px;
+    margin-left: 10px;
+    margin-right: 10px;
+    background-color: azure;
+    border-radius: 10px;
+}
+
+.T_Pic {
+    width: 100px;height: 100px;
+    border-radius: 50%;
+    margin: 5px 5px;
+}
+.L_Pic {
+    width: 100px;height: 100px;
+    border-radius: 50%;
+    margin: 5px 5px;
+}
+
+.Lion {
+    display: flex;
+    justify-content: start;
+    background-color: rgb(190, 230, 174);
+  
+}
+.SMain {
+    display: flex;
+    background-color: rgb(127, 181, 167);
+
+p {
+    color: black;
+    text-align: justify;
+    margin: 10px 10px  ;
+}
+
+width: 500px;height: 250px;
+border: 1px solid brown;
+border-radius: 10px;
+margin: 10px 10px;
+}
+
+.TMain {
+    display: flex;
+    background-color: rgb(180, 177, 222);
+
+p {
+    color: black;
+    text-align: justify;
+    margin: 10px 10px  ;
+}
+
+   width: 500px;height: 250px; 
+   border: 1px solid brown;
+   border-radius: 10px;
+   margin: 10px 10px;
+}
+
+.LMain {
+    display: flex;
+    background-color: rgb(214, 193, 153);
+
+p {
+    color: black;
+    text-align: justify;
+    margin: 10px 10px  ;
+}
+
+width: 500px;height: 250px;
+border: 1px solid brown;
+border-radius: 10px;
+margin: 10px 10px;
+}
+
+@media screen and (max-width: 768px) {
+    ul {
+        width: 80px;
+        display: flex;
+        justify-content: start;
+        gap: 5px;
+    }
+
+    .hero-container {
+        
+        grid-template-columns: 1fr;
+    }
+
+    .M_BTN {
+        display: none;
+    }
+    
+    .M-BTN {
+        display:flex;
+        width: 60px;
+        height: 20px; 
+    }
+    .Pic {
+        opacity: 0;
+        display: none;
+    }
+    
+
+
+    .Main {
+        display:flex;
+        width: 320px;
+        height: 370px;
+        border: 1px solid blue;
+        margin: 10px 10px 10px 10px;
+        align-items: center;
+        justify-content: center;
+        background-color: rgb(135, 200, 221);
+}
+.M_Sect {
+    width: 300px; height: 350px;
+    background-color: bisque;
+}
+ 
+.M_Pic {
+    width: 250px;height: 250px;
+}
+.LMain p {
+    margin-top: 5px;
+    width: 30%;
+    flex-wrap: wrap;
+    font-size: smaller;
+
+}
+
+}
+
+@media  screen and (min-width: 768px)
+ {
+    .M_Sect {
+        width: 750px;height: 450px;
+        background-color: bisque;
+    }
+
+    .M-BTN {
+        display: none;
+    }
+
+ 
+ }
+ p {
+    padding: 10px;
+ }
+
+ .K_info {
+    display: flex;
+    flex-wrap: wrap;
+    color: black;
+    font-size: smaller;
+    text-align: justify;
+    overflow: scroll;
+
+ }
+ .K_info p {
+    width: 30%;
+    padding: 20px;
+ }
+
+ .ch {
+    overflow: scroll;
+    font-size: smaller;
+ }
+
+    
